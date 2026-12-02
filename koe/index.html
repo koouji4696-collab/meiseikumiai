@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>賛同・意見フォーム｜明星学苑（府中校）教職員組合</title>
+<style>
+  :root { --ink: #333538; --sub: #6b6d70; --paper: #ffffff; --soft: #f3f3f1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif; line-height: 1.7; }
+  main { max-width: 520px; margin: 0 auto; padding: 32px 16px 48px; }
+  .org { margin: 0 0 6px; font-size: 13px; color: var(--sub); letter-spacing: .04em; }
+  h1 { margin: 0 0 14px; font-size: 24px; line-height: 1.35; font-weight: 900; }
+  p { margin: 0 0 12px; font-size: 15px; }
+  .btn { display: block; margin: 22px 0 14px; padding: 15px 18px; border-radius: 12px; background: var(--ink); color: #fff;
+    text-align: center; font-size: 17px; font-weight: 700; text-decoration: none; }
+  .btn[aria-disabled="true"] { background: #a7a8aa; pointer-events: none; }
+  .box { margin-top: 18px; padding: 12px 14px; border-radius: 10px; background: var(--soft); }
+  .box p { font-size: 14px; margin: 0 0 6px; }
+  .box p:last-child { margin: 0; }
+  .note { font-size: 13px; color: var(--sub); margin-top: 14px; }
+  #wait { display: none; font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <p class="org">明星学苑（府中校）教職員組合</p>
+  <h1>人事考課制度について、<br>賛同と声をお寄せください</h1>
+  <p>組合は12月21日（月）の団体交渉で、評価の結果を給与に結びつける人事考課制度の導入に反対し、賃金の変更には組合の同意を必要とする労働協約の締結を求めます。</p>
+  <p>「教員の過半数が反対している」と示すために、組合員かどうかに関わりなく、賛同と意見を集めています。</p>
+  <a id="go" class="btn" href="#" aria-disabled="true">フォームを開く（1分）</a>
+  <p id="wait">フォームは準備中です。少し時間をおいて、もう一度開いてください。</p>
+  <div class="box">
+    <p>名前を書かずに回答できます。</p>
+    <p>回答を見るのは執行委員だけです。学校のシステムは使っていません。</p>
+    <p>名前を法人に示すのは、そう選んだ方だけです。</p>
+    <p>集約の締切：12月17日（木）</p>
+  </div>
+  <p class="note">紙でも回答できます。『前進』2面の下の欄を切り取って、執行委員にお渡しください。</p>
+</main>
+<script>
+  // ここにフォームのURLを貼る（setup の実行ログに出た1行をそのまま）
+  const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSe_E4wwyFoLlENNyurrgN_UrXTrrI0nrOMgrQmJLJ83frC9sg/viewform';
+
+  (function () {
+    const go = document.getElementById('go');
+    if (FORM_URL) {
+      go.href = FORM_URL;
+      go.removeAttribute('aria-disabled');
+      location.replace(FORM_URL);
+    } else {
+      document.getElementById('wait').style.display = 'block';
+    }
+  })();
+</script>
+</body>
+</html>
